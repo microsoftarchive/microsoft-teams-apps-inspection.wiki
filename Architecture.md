@@ -1,1 +1,1 @@
-k
+![Overall architecture](https://github.com/OfficeDev/microsoft-teams-apps-inspection/blob/main/Inspection%20Data%20Model.png?raw=true)
