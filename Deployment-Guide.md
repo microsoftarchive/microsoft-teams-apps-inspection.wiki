@@ -1,4 +1,4 @@
-##Import solution in Dataverse
+## Import solution in Dataverse
 
 1.	Log in to make.powerapps.com
 2.	Select the environment with a Dataverse database (not the default environment
@@ -10,7 +10,7 @@
 8.	Once import completes, click Publish all customizations
  
 
-##Edit canvas app
+## Edit canvas app
 
 To modify the canvas app in the solution, follow these steps:
 1.	Lot in to make.powerapps.com
@@ -21,7 +21,7 @@ To modify the canvas app in the solution, follow these steps:
 6.	Selecte Edit
 7.	The app will open in the Power Apps maker studio
 
-##Add app to Microsoft Teams
+## Add app to Microsoft Teams
 
 Perform the following steps to add the app to a Teams channel:
 1.	Open Microsoft Teams
